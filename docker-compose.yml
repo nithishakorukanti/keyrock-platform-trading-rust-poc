@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  keyrock-platform-trading-rust-poc:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      RUST_LOG: info

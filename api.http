@@ -1,0 +1,26 @@
+### Health
+GET http://localhost:8080/health
+
+### Ingest trade
+POST http://localhost:8080/api/v1/trades
+Content-Type: application/json
+
+{
+  "exchange": "binance",
+  "venue": "spot",
+  "symbol": "BTC-USDT",
+  "side": "buy",
+  "price": 43123.55,
+  "quantity": 0.25,
+  "trader": "algo-mm-01",
+  "strategy": "liquidity-maker"
+}
+
+### List trades
+GET http://localhost:8080/api/v1/trades?exchange=binance
+
+### Reconcile
+POST http://localhost:8080/api/v1/reconciliation
+
+### Metrics
+GET http://localhost:8080/api/v1/metrics
